@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dongmyung-pm-portfolio.vercel.app/sitemap.xml
